@@ -4,7 +4,7 @@ import path from "path";
 
 // https://vitejs.dev/config/
 export default defineConfig(({ mode }) => ({
-  base: mode === "production" ? "/buildright-site/" : "/",
+  base: mode === "production" ? "/construction-website/" : "/",
   server: {
     host: "::",
     port: 8081,
